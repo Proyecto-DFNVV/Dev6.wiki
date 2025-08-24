@@ -29,7 +29,7 @@ Dejar configurado el repo con artefactos iniciales y documentación: IEEE830, RE
 | Issue | Tarea | Responsable | Criterios de aceptación |
 |------|-------|-------------|-------------------------|
 | #1   | Subir IEEE830 a `/docs` | Verónica | PDF en `/docs` + link en README y Wiki |
-| #2   | README alineado a IEEE | Jonathan | Sección Tecnologías (GitHub / MySQL / HTML+CSS / Python) + links a `/docs` |
-| #3   | Diagrama de clases UML | Daniela | PNG en `/docs` + link en README/Wiki |
-| #4   | DER (lógico) | Gonzalo | PNG/PDF en `/docs` + link en README/Wiki |
+| #2   | README alineado a IEEE | Daniela | Sección Tecnologías (GitHub / MySQL / HTML+CSS / Python) + links a `/docs` |
+| #3   | Diagrama de clases UML | Gonzalo | PNG en `/docs` + link en README/Wiki |
+| #4   | DER (lógico) | Jonathan | PNG/PDF en `/docs` + link en README/Wiki |
 | #5   | Estructura front (4 HTML) | Valeria | `index.html`, `propiedades.html`, `contacto.html`, `faq.html` con nav |
