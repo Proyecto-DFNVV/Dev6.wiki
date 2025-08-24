@@ -1,5 +1,5 @@
 
-#Sprint‐0‐Planning‐Goal Backlog
+# Sprint‐0‐Planning‐Goal Backlog
 
 Acta – Sprint Planning 0 (13–24 Ago 2025)
 
