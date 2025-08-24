@@ -32,4 +32,4 @@ Dejar configurado el repo con artefactos iniciales y documentación: IEEE830, RE
 | #2   | README alineado a IEEE | Daniela | Sección Tecnologías (GitHub / MySQL / HTML+CSS / Python) + links a `/docs` |
 | #3   | Diagrama de clases UML | Gonzalo | PNG en `/docs` + link en README/Wiki |
 | #4   | DER (lógico) | Jonathan | PNG/PDF en `/docs` + link en README/Wiki |
-| #5   | Estructura front (4 HTML) | Valeria | `index.html`, `propiedades.html`, `contacto.html`, `faq.html` con nav |
+| #5   | Estructura front (4 HTML) | Alejandro | `index.html`, `propiedades.html`, `contacto.html`, `faq.html` con nav |
