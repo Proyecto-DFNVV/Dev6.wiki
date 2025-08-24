@@ -31,5 +31,5 @@ Rama feature + PR revisado por 1 compañero
 ## 📚 Documentación (repo)
 - [IEEE830 – Especificación de Requisitos](./docs/IEEE830.pdf)  
 - [DER – Diagrama de Clases](./docs/DER.pdf)  
-- [Sprint 0](../../blob/main/docs/Sprint0.pdf)
+
 
