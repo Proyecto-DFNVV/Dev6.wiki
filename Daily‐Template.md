@@ -5,7 +5,7 @@ Fecha: 15/08/2025
 ¿Tengo algún impedimento?
 Este formato será usado en los encuentros diarios.
 
-
+--------------------
 **Fecha:** 24-08-2025
 
 - **Ayer:** subí DER.png y revisé clases UML.
