@@ -29,8 +29,7 @@ Rama feature + PR revisado por 1 compañero
 
 
 ## 📚 Documentación (repo)
-- [IEEE 830](../../blob/main/docs/IEEE830.pdf)
-- [DER (lógico)](../../blob/main/docs/DER.png)
-- [Diagrama de Clases](../../blob/main/docs/DiagramaClases.png)
+- [IEEE830 – Especificación de Requisitos](./docs/IEEE830.pdf)  
+- [DER – Diagrama de Clases](./docs/DER.pdf)  
 - [Sprint 0](../../blob/main/docs/Sprint0.pdf)
 
