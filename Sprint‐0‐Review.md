@@ -21,7 +21,7 @@ El objetivo del Sprint 0 se alcanzó, dejando la base para los próximos sprints
 - 1 PR mergeado a `develop`
 
 ## Demo (video 5–10 min)
-➡️ [Video](https://drive.google.com/file/d/1bmZEsBJre8YFpY0Ys8Fuw6dlTOYA0tw4/view?usp=sharing)]
+➡️ [Video](https://drive.google.com/file/d/1bmZEsBJre8YFpY0Ys8Fuw6dlTOYA0tw4/view?usp=sharing)
 
 ## Próximos pasos
 - Maquetado del catálogo (home + listado)
