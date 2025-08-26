@@ -1,16 +1,10 @@
-Inmobiliaria Saul Hnos – Wiki
+## Inmobiliaria Saul Hnos – Wiki
 
 Proyecto Dev6 · Sprint 0
 Sitio web responsive para catálogo de propiedades y gestión de consultas.
 
-## 👨‍💻 Equipo
-| Rol             | Nombre(s) |
-|-----------------|-----------|
-| Scrum Master    | Moya Verónica |
-| Developers      | Ruzzi Valeria, Corvalán Alejandro, Salvo Daniela, Velasco Gonzalo, Guillén Jonathan |
 
-
-🧩 Alcance Sprint 0 (resumen)
+##🧩 Alcance Sprint 0 (resumen)
 
 README alineado a IEEE830
 
@@ -22,12 +16,13 @@ Estructura de front
 
 Set up de issues/branches/PRs
 
-👥 Equipo
+## 👨‍💻 Equipo
+| Rol             | Nombre(s) |
+|-----------------|-----------|
+| Scrum Master    | Moya Verónica |
+| Developers      | Ruzzi Valeria, Corvalán Alejandro, Salvo Daniela, Velasco Gonzalo, Guillén Jonathan |
 
-Scrum Master: Moya Verónica
-Devs: Ruzzi Valeria, Corvalán Alejandro, Salvo Daniela, Velasco Gonzalo, Guillén Jonathan
-
-✅ Definition of Done (DoD)
+## ✅ Definition of Done (DoD)
 
 Issue con descripción y criterios de aceptación
 
