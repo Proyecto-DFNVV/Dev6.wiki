@@ -3,6 +3,12 @@ Inmobiliaria Saul Hnos – Wiki
 Proyecto Dev6 · Sprint 0
 Sitio web responsive para catálogo de propiedades y gestión de consultas.
 
+## 👨‍💻 Equipo
+| Rol             | Nombre(s) |
+|-----------------|-----------|
+| Scrum Master    | Moya Verónica |
+| Developers      | Ruzzi Valeria, Corvalán Alejandro, Salvo Daniela, Velasco Gonzalo, Guillén Jonathan |
+
 
 🧩 Alcance Sprint 0 (resumen)
 
