@@ -31,7 +31,7 @@ Set up de issues/branches/PRs
 
 Issue con descripción y criterios de aceptación
 
-Rama feature + PR revisado por 2 compañero
+Rama feature + PR revisado por 2 compañeros
 
 
 ## 📚 Documentación (repo)
