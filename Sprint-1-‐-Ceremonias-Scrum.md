@@ -8,11 +8,10 @@ Definir  tareas iniciales para construir el MVP del sistema de gestión de alqui
 Entregar modelo relacional (`docs/schema.sql`)
 
 ## Historias de Usuario seleccionadas
-- HU-01: Listado de propiedades con filtros.
-- HU-02: Ver detalle de propiedad con fotos y descripción.
+- HU-01: Navegar sitio
+- HU-02: Ver detalle de propiedades con fotos y descripción.
 - HU-03: Formulario de contacto.
-- HU-04: Agenda de visitas vía formulario.
-- HU-05: Menú de navegación responsive.
+[Historias de usuario](https://github.com/Proyecto-DFNVV/Dev6/blob/Develop/docs/Historias%20Usuario%20dev6.xlsx)
 
 ## Responsables
 - @ →   
