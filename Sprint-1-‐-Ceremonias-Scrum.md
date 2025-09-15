@@ -5,6 +5,7 @@
 
 ## Objetivo del Sprint
 Definir  tareas iniciales para construir el MVP del sistema de gestión de alquileres.
+Entregar modelo relacional (`docs/schema.sql`)
 
 ## Historias de Usuario seleccionadas
 - HU-01: Listado de propiedades con filtros.
@@ -26,6 +27,8 @@ Tener un prototipo navegable con listado de propiedades y formulario de contacto
 
 
 # Sprint Review
+
+
 
 **Fecha:** 14/09/2025  
 **Participantes:** todo el equipo.  
@@ -56,3 +59,4 @@ Tener un prototipo navegable con listado de propiedades y formulario de contacto
 
 
 # Documentación y avances
+
