@@ -60,3 +60,4 @@ Tener un prototipo navegable con listado de propiedades y formulario de contacto
 
 # Documentación y avances
 
+[Schema SQL](docs/schema.sql)
