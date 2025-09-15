@@ -42,9 +42,9 @@ Tener un prototipo navegable con listado de propiedades y formulario de contacto
 
 # Sprint Retrospective
 
-**Fecha:** 18/09/2025  
+**Fecha:** 15/09/2025  
 
-##Qué salió bien
+## Qué salió bien
 - Buena comunicación en WhatsApp.  
 - Documentación casi al día.  
 - Avance en funcionalidades principales.  
