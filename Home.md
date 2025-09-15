@@ -37,4 +37,4 @@ Rama feature + PR revisado por 2 compañeros
 ## 📚 Documentación (repo)
 - [IEEE830 – Especificación de Requisitos](./docs/IEEE830.pdf)  
 - [DER – Diagrama de Clases](./docs/DER.pdf)
-- [Schema SQL](./docs/schema.sql)
+- [Schema SQL](docs/schema.sql)
