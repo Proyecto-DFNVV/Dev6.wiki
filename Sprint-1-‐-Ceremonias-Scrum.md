@@ -24,8 +24,6 @@ Definir  tareas iniciales para construir el MVP del sistema de gestión de alqui
 ## Criterio de éxito
 Tener un prototipo navegable con listado de propiedades y formulario de contacto funcional.
 
-# Daily 
-
 
 # Sprint Review
 
@@ -38,11 +36,23 @@ Tener un prototipo navegable con listado de propiedades y formulario de contacto
 - Documento IEEE 830 inicial.  
 
 ## Decisiones
-- Ajustar filtros en Sprint 2.  
+- Ajustar filtros en próxima Sprint.  
 - Subir documentos corregidos a /docs.
 
 
 # Sprint Retrospective
+
+**Fecha:** 18/09/2025  
+
+##Qué salió bien
+- Buena comunicación en WhatsApp.  
+- Documentación casi al día.  
+- Avance en funcionalidades principales.  
+
+## Qué mejorar
+- Mejor coordinación de horarios.  
+- Hacer Pull Request siempre a rama develop.  
+- Revisar tareas en el tablero Kanban antes de empezar.
 
 
 # Documentación y avances
