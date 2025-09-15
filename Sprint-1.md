@@ -1,0 +1,1 @@
+Detallar como se organizo la Sprint1
