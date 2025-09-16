@@ -40,6 +40,8 @@ Tener un prototipo navegable con listado de propiedades y formulario de contacto
 ## Decisiones
 - Ajustar filtros en próxima Sprint.  
 - Subir documentos corregidos a /docs.
+- Cada miembro verifica avances en la estructura de las páginas web.  
+- Verificamos las Historias de Usuario.
 
 
 # Sprint Retrospective
