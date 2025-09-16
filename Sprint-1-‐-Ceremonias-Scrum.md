@@ -9,9 +9,11 @@ Entregar modelo relacional (`docs/schema.sql`)
 
 ## Historias de Usuario seleccionadas
 - HU-01: Navegar sitio
-- HU-02: Ver detalle de propiedades con fotos y descripción.
-- HU-03: Formulario de contacto.
+- HU-02: Ver detalle de propiedades con fotos y descripción
+- HU-03: Formulario de contacto
 [Historias de usuario](https://github.com/Proyecto-DFNVV/Dev6/blob/Develop/docs/Historias%20Usuario%20dev6.xlsx)
+- HU-04: Guardar propiedades favoritas
+- HU-05: Reseñas de propiedades/propietarios
 
 ## Responsables
 - @ →   
