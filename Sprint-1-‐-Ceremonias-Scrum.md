@@ -67,8 +67,3 @@ Acción planificada Sprint 2: agregar campo fecha_rescision a contratos_alquiler
 - Hacer Pull Request siempre a rama develop.  
 - Revisar tareas en el tablero Kanban antes de empezar.
 
-
-# Documentación y avances
-
-[Schema SQL](docs/schema.sql)
-[Historias de usuario](https://github.com/Proyecto-DFNVV/Dev6/blob/Develop/docs/Historias%20Usuario%20dev6.xlsx)
