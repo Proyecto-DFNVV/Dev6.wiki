@@ -48,7 +48,7 @@ Tener un prototipo navegable con listado de propiedades y formulario de contacto
 
 ## Observaciones y decisiones
 
-Observación de cátedra: “¿rescindido y finalizado usan la misma fecha?”
+Observación : “¿rescindido y finalizado usan la misma fecha?”
 Decisión Sprint 1: documentamos que finalizado usa fecha_fin y rescindido requiere una fecha propia. No se modifica la BD en este sprint.
 Acción planificada Sprint 2: agregar campo fecha_rescision a contratos_alquiler y actualizar DER/UML/SQL.
 
