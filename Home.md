@@ -38,7 +38,7 @@ Rama feature + PR revisado por 2 compañeros
 - [IEEE830 – Especificación de Requisitos](./docs/IEEE830.pdf)  
 - [DER – Diagrama de Clases](./docs/DER.pdf)
 
-       Nota: el estado rescindido implica una fecha real de término distinta de fecha_fin. Se agregará fecha_rescision en Sprint 2.
+  Nota: el estado rescindido implica una fecha real de término distinta de fecha_fin. Se agregará fecha_rescision en Sprint 2.
 
 - [Schema SQL](docs/schema.sql)
 - [Historias de usuario](https://github.com/Proyecto-DFNVV/Dev6/blob/Develop/docs/Historias%20Usuario%20dev6.xlsx)
