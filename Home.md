@@ -33,6 +33,7 @@ Issue con descripción y criterios de aceptación
 
 Rama feature + PR revisado por 2 compañeros
 
+## 📂 Documentación
 
 - [IEEE830 – Especificación de Requisitos](https://github.com/Proyecto-DFNVV/Dev6/blob/main/docs/IEEE830.pdf)
 - [Diagrama entidad relación – Diagrama de Clases UML](https://github.com/Proyecto-DFNVV/Dev6/blob/main/docs/DER%20y%20Diagrama%20de%20clase.pdf)  
