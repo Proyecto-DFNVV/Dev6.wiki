@@ -36,7 +36,7 @@ Rama feature + PR revisado por 2 compañeros
 
 ## 📚 Documentación (repo)
 - [IEEE830 – Especificación de Requisitos](./docs/IEEE830.pdf)  
-- [DER – Diagrama de Clases](./docs/DER.pdf)
+- [DER – Diagrama de Clases](./docs/DER%20y%20Diagrama%20de%20clase.pdf)
 
   (Nota: el estado rescindido implica una fecha real de término distinta de fecha_fin. Se agregará fecha_rescision en Sprint 2)
 
