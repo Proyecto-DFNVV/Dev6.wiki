@@ -18,7 +18,7 @@ Construir un prototipo navegable del sitio web (frontend) y establecer las bases
 | **HU-04** | Guardar favoritos | Como Usuario, quiero guardar propiedades favoritas para tener una lista de las que me gustan. | 3 | Gonzalo Velasco |
 | **HU-05** | Ver reseñas | Como Usuario, quiero ver reseñas de propiedades para tener más confianza en la elección. | 2 | Jonathan Guillén |
 
-**Enlace al Backlog Completo en Google Sheets:** [Product Backlog - Dev6](https://docs.google.com/spreadsheets/d/1Kp1DKsy8N1ubMoLdLvDve8G5GEpLTiSvWCnp-JkGc40/edit?pli=1&gid=1099442861#gid=1099442861)
+**Enlace al Backlog Completo en Google Sheets:** [Historias de Usuarios](https://docs.google.com/spreadsheets/d/1Kp1DKsy8N1ubMoLdLvDve8G5GEpLTiSvWCnp-JkGc40/edit?pli=1&gid=1099442861#gid=1099442861)
 
 ### Guía de Estimación de Story Points
 *La estimación refleja complejidad y esfuerzo, no tiempo.*
