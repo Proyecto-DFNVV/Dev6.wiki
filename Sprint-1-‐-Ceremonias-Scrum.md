@@ -12,21 +12,21 @@ Construir un prototipo navegable del sitio web (frontend) y establecer las bases
 
 | ID | Título | Historia de Usuario | Story Points | Responsable |
 | :--- | :--- | :--- | :--- | :--- |
-| **HU-01** | Navegar sitio | Como Usuario, quiero navegar el sitio para explorar las propiedades. | 3 | Alejandro Corvalan |
-| **HU-02** | Ver detalle de propiedades | Como Usuario, quiero ver el detalle de las propiedades para conocer más de ellas. | 5 | Valeria Ruzzi |
+| **HU-01** | Navegar sitio | Como Usuario, quiero navegar el sitio para explorar las propiedades. | 5 | Alejandro Corvalan |
+| **HU-02** | Ver detalle de propiedades | Como Usuario, quiero ver el detalle de las propiedades para conocer más de ellas. | 2 | Valeria Ruzzi |
 | **HU-03** | Formulario de contacto | Como Usuario, quiero enviar un formulario de contacto para comunicarme con un asesor. | 5 | Daniela Salvo |
 | **HU-04** | Guardar favoritos | Como Usuario, quiero guardar propiedades favoritas para tener una lista de las que me gustan. | 3 | Gonzalo Velasco |
 | **HU-05** | Ver reseñas | Como Usuario, quiero ver reseñas de propiedades para tener más confianza en la elección. | 2 | Jonathan Guillén |
 
-**Enlace al Backlog Completo en Google Sheets:** [Historias de Usuarios](https://docs.google.com/spreadsheets/d/1Kp1DKsy8N1ubMoLdLvDve8G5GEpLTiSvWCnp-JkGc40/edit?pli=1&gid=1099442861#gid=1099442861)
+**Enlace al Backlog Completo en Google Sheets:** [Product Backlog - Dev6](https://docs.google.com/spreadsheets/d/1Kp1DKsy8N1ubMoLdLvDve8G5GEpLTiSvWCnp-JkGc40/edit?pli=1&gid=1099442861#gid=1099442861)
 
-### Guía de Estimación de Story Points
+### Guía de Estimación de Story Points (Escala 1-5)
 *La estimación refleja complejidad y esfuerzo, no tiempo.*
 * **1 Punto:** Tarea mínima, trivial y completamente entendida.
-* **2 Puntos:** Tarea pequeña, requiere poco esfuerzo.
-* **3 Puntos:** Tarea mediana, bien definida y de complejidad moderada.
-* **5 Puntos:** Tarea grande, tiene varias partes móviles o algo de incertidumbre.
-* **8 Puntos (o más):** Tarea muy grande o compleja. Es una señal para dividir la historia en tareas más pequeñas.
+* **2 Puntos:** Tarea pequeña, pero requiere un poco más de trabajo que una de 1 punto.
+* **3 Puntos:** Tarea mediana. Es la "medida estándar", bien definida y de complejidad moderada.
+* **4 Puntos:** Tarea grande, con una complejidad considerable o varias partes móviles.
+* **5 Puntos:** Tarea muy grande o compleja. Es el límite y una señal para considerar si puede dividirse en historias más pequeñas.
 
 ### Criterio de Éxito
 Tener un prototipo navegable con listado de propiedades y un formulario de contacto funcional a nivel de backend (prueba por consola).
