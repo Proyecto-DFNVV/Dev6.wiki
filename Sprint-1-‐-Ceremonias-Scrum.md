@@ -18,7 +18,15 @@ Construir un prototipo navegable del sitio web (frontend) y establecer las bases
 | **HU-04** | Guardar favoritos | Como Usuario, quiero guardar propiedades favoritas para tener una lista de las que me gustan. | 3 | Gonzalo Velasco |
 | **HU-05** | Ver reseñas | Como Usuario, quiero ver reseñas de propiedades para tener más confianza en la elección. | 2 | Jonathan Guillén |
 
-**Enlace al Backlog Completo en Google Sheets:** `[Pega aquí el enlace a tu Google Sheet]`
+**Enlace al Backlog Completo en Google Sheets:** [Product Backlog - Dev6](https://docs.google.com/spreadsheets/d/1Kp1DKsy8N1ubMoLdLvDve8G5GEpLTiSvWCnp-JkGc40/edit?pli=1&gid=1099442861#gid=1099442861)
+
+### Guía de Estimación de Story Points
+*La estimación refleja complejidad y esfuerzo, no tiempo.*
+* **1 Punto:** Tarea mínima, trivial y completamente entendida.
+* **2 Puntos:** Tarea pequeña, requiere poco esfuerzo.
+* **3 Puntos:** Tarea mediana, bien definida y de complejidad moderada.
+* **5 Puntos:** Tarea grande, tiene varias partes móviles o algo de incertidumbre.
+* **8 Puntos (o más):** Tarea muy grande o compleja. Es una señal para dividir la historia en tareas más pequeñas.
 
 ### Criterio de Éxito
 Tener un prototipo navegable con listado de propiedades y un formulario de contacto funcional a nivel de backend (prueba por consola).
