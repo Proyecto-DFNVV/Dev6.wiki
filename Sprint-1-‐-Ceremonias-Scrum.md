@@ -1,5 +1,3 @@
-# Sprint 1 – Ceremonias Scrum
-
 ## Sprint 1 Planning
 
 * **Fecha:** 10/09/2025
