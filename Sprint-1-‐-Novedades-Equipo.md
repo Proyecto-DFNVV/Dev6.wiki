@@ -1,1 +1,0 @@
-En esta sección cada miembro aportará novedades del desarrollo 
