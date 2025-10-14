@@ -44,11 +44,12 @@ Rama feature + PR revisado por 2 compañeros
 
 
 
-## 🧪 Información pestaña "Acceso Clientes"
 
-- 🌐 **URL del Dashboard:**  
-  [https://dev6.vercel.app/](https://dev6.vercel.app/)
 
-- 👤 **Usuario:** `VivianaG`  
-- 🔑 **Contraseña:** `password123`
+```ini
+[Acceso Clientes]
+URL del Dashboard: https://dev6.vercel.app/
+Usuario: VivianaG
+Contraseña: password123
+
 
