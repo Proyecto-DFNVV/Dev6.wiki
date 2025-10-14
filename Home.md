@@ -41,3 +41,14 @@ Rama feature + PR revisado por 2 compañeros
 - [Schema SQL](https://github.com/Proyecto-DFNVV/Dev6/blob/main/docs/schema.sql)
 - [Diagrama Modelo Relacional (PNG)](https://github.com/Proyecto-DFNVV/Dev6/blob/main/docs/Diagrama%20Modelo%20Relacional.png)
 - [Historias de usuario](https://docs.google.com/spreadsheets/d/1Kp1DKsy8N1ubMoLdLvDve8G5GEpLTiSvWCnp-JkGc40/edit?pli=1&gid=1099442861#gid=1099442861)
+
+
+
+## 🧪 Información pestaña "Acceso Clientes"
+
+- 🌐 **URL del Dashboard:**  
+  [https://dev6.vercel.app/](https://dev6.vercel.app/)
+
+- 👤 **Usuario:** `VivianaG`  
+- 🔑 **Contraseña:** `password123`
+
