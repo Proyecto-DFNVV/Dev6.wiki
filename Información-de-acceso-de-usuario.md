@@ -5,6 +5,3 @@
 
 - 👤 **Usuario:** `VivianaG`  
 - 🔑 **Contraseña:** `password123`
-
-- 👤 **Usuario:** `VivianaG`  
-- 🔑 **Contraseña:** `password123`
