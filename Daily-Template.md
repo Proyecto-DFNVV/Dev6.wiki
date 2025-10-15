@@ -11,3 +11,14 @@ Este formato será usado en los encuentros diarios.
 - **Ayer:** subí DER.png y revisé clases UML.
 - **Hoy:** corregir README (tecnologías) y enlazar docs desde Wiki.
 - **Impedimentos:** falta subir el video de Review (lo grabamos a la tarde).
+
+--------------------
+
+**Fecha:** 11/10/2025
+- Actualicé el link para acceder a la planilla de historias de usuarios
+- Actualicé el docuemnteo IEEE830 y modifiqué el enlace para acceder al mismo
+
+--------------------
+
+**Fecha:** 13/10/2025
+- Agrego sprint2 - ceremonia scrum para actualizar wiki
