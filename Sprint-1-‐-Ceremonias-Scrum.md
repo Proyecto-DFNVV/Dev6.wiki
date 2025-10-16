@@ -56,4 +56,4 @@ Tener un prototipo navegable con listado de propiedades y un formulario de conta
 ### Qué mejorar
 * **Proceso de Git:** Es fundamental adoptar el flujo de trabajo de `commits` desde la terminal y `Pull Requests` para la revisión de código, en lugar de subir archivos directamente. Se debe seguir la estructura de ramas (`develop`, `feature`).
 * **Estimaciones:** Abandonar las estimaciones en horas y adoptar formalmente el uso de **Story Points** para reflejar la complejidad real de las tareas.
-* **Sincronización de Documentación:** Se debe mantener una coherencia estricta entre el Backlog, el `IEEE830`, los `Issues` y la Wiki.
+* **Sincronización de Documentación:** Se debe mantener una coherencia estricta entre el Backlog, el `IEEE830`, los `Issues` y la Wiki
