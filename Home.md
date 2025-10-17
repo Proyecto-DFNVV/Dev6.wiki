@@ -19,7 +19,6 @@ Set up de issues/branches/PRs
 ## 👨‍💻 Equipo
 | Rol             | Nombre(s) |
 |-----------------|-----------|
-| Scrum Master    | Moya Verónica |
 | Developers      | Corvalán Alejandro |
 | Developers      | Ruzzi Valeria |
 | Developers      | Salvo Daniela |
