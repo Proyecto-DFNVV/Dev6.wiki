@@ -35,7 +35,7 @@ Rama feature + PR revisado por 2 compañeros
 
 ## 📂 Documentación
 
-- [IEEE830 – Especificación de Requisitos](https://github.com/Proyecto-DFNVV/Dev6/blob/main/docs/IEEE830.pdf)
+- [IEEE830 – Especificación de Requisitos](https://github.com/Proyecto-DFNVV/Dev6/blob/main/docs/IEEE830%20-%20Inmobiliaria%20Saul%20Hnos%20(2).pdf)
 - [Diagrama entidad relación – Diagrama de Clases UML](https://github.com/Proyecto-DFNVV/Dev6/blob/main/docs/DER%20y%20Diagrama%20de%20clase.pdf)  
   *(Nota: “rescindido” tendrá `fecha_rescision` en Sprint 2).*
 - [Schema SQL](https://github.com/Proyecto-DFNVV/Dev6/blob/main/docs/schema.sql)
