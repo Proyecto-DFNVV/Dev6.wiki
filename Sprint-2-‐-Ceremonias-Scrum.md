@@ -99,6 +99,10 @@ Repositorio GitHub: [Link](https://github.com/Proyecto-DFNVV/Dev6)
 
 Despliegue Web: [Link](https://dev6.vercel.app/)
 
+  👤 Usuario: VivianaG
+
+  🔑 Contraseña: password123
+
 Póster: [Link](https://www.canva.com/design/DAG1-fpgSeU/1hegGZhHoGq_7zKvUBX6xg/edit)
 
 Documento ABP grupal: [Link](https://docs.google.com/document/d/1ZPVs-1J5HXOpraZMHBsjx0yXiQ5Xrqz7EMddbifTf0Q/edit?tab=t.0#heading=h.tdglqo4tdh0p)
