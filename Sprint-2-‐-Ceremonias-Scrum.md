@@ -85,3 +85,19 @@ Qué mejorar:
 [VIDEO DE PRESENTACIÓN](https://uccor.instructuremedia.com/embed/a570630d-4849-45f3-9354-b1d09e8f6759)
 
 ----
+**Actividades realizadas**
+
+* Release en GitHub de la aplicación.
+* Despliegue web en GitHub Pages o servidor externo (hosting gratuito).
+* Presentación del Documento ABP y Póster.
+
+Evidencias
+
+Repositorio GitHub: [<URL del repo>](https://github.com/Proyecto-DFNVV/Dev6)
+
+Despliegue Web: [dev6.vercel.app](https://dev6.vercel.app/)
+
+Póster: [<URL del póster>](https://www.canva.com/design/DAG1-fpgSeU/1hegGZhHoGq_7zKvUBX6xg/edit)
+
+Documento ABP grupal: [<URL del documento>](https://docs.google.com/document/d/1ZPVs-1J5HXOpraZMHBsjx0yXiQ5Xrqz7EMddbifTf0Q/edit?tab=t.0#heading=h.tdglqo4tdh0p)
+
