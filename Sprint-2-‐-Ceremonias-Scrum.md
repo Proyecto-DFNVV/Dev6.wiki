@@ -99,9 +99,9 @@ Repositorio GitHub: [Link](https://github.com/Proyecto-DFNVV/Dev6)
 
 Despliegue Web: [Link](https://dev6.vercel.app/)
 
-  👤 Usuario: VivianaG
+      *  👤 Usuario: VivianaG
 
-  🔑 Contraseña: password123
+      *  🔑 Contraseña: password123
 
 Póster: [Link](https://www.canva.com/design/DAG1-fpgSeU/1hegGZhHoGq_7zKvUBX6xg/edit)
 
