@@ -25,5 +25,5 @@ Este formato será usado en los encuentros diarios.
 
 --------------------
 
-**Fecha:** 13/10/2025
+**Fecha:** 16/10/2025
 - Últimos Ajustes - ceremonia scrum para actualizar el proyecto a Release 1.0
