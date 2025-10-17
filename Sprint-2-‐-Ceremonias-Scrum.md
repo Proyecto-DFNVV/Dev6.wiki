@@ -85,13 +85,15 @@ Qué mejorar:
 [VIDEO DE PRESENTACIÓN](https://uccor.instructuremedia.com/embed/a570630d-4849-45f3-9354-b1d09e8f6759)
 
 ----
+## ENTREGA FINAL ABP 16/10/2025
+
 **Actividades realizadas**
 
 * Release en GitHub de la aplicación.
 * Despliegue web en GitHub Pages o servidor externo (hosting gratuito).
 * Presentación del Documento ABP y Póster.
 
-Evidencias
+**Evidencias**
 
 Repositorio GitHub: [Link](https://github.com/Proyecto-DFNVV/Dev6)
 
